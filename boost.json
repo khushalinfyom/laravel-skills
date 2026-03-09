@@ -11,6 +11,8 @@
     ],
     "sail": false,
     "skills": [
-        "livewire-development"
+        "livewire-development",
+        "laravel-11-12-app-guidelines",
+        "php-laravel"
     ]
 }
